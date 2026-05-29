@@ -11,6 +11,21 @@
 - With 3–4 original types, a pager at the bottom lets you flip between two pages of two columns each.
 - The replacement type you picked is shown at the bottom-left of the result screen (labeled `New type`) so you don't lose track of it across pages.
 
+## Screenshots
+
+Overview with your current types:
+
+![Overview](screenshots/overview-types.png)
+
+Delta picker — your current types sit read-only at the top, pickable types below:
+
+![Pick a type](screenshots/delta-pick-a-type.png)
+
+Result view, page 1 and page 2:
+
+![Results page 1](screenshots/delta-results-1.png)
+![Results page 2](screenshots/delta-results-2.png)
+
 ## Install
 
 In the Tracker, open the Extensions screen and click **Install a new extension**. Paste this repo's URL:
