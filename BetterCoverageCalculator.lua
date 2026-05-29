@@ -1,6 +1,6 @@
 local function BetterCoverageCalculator()
 	local self = {}
-	self.version = "1.0"
+	self.version = "1.1"
 	self.name = "Better Coverage Calculator"
 	self.author = "Yukisaka"
 	self.description = "Adds a Delta mode to the Coverage Calculator: pick a replacement type and see, per original type, how coverage would change."
@@ -314,6 +314,16 @@ local function BetterCoverageCalculator()
 				end
 				Drawing.drawText(cx, rowY, tostring(val), Theme.COLORS[colorKey], canvas.shadow)
 				colIdx = colIdx + 1
+			end
+		end
+
+		if deltaChosenType then
+			local indicatorY = y0 + #RESULT_LAYOUT * rowH - 2
+			Drawing.drawText(labelX, indicatorY + 2, "New type",
+				Theme.COLORS["Header text"], canvas.shadow)
+			local iconPath = Drawing.getImagePath("PokemonType", deltaChosenType)
+			if iconPath then
+				Drawing.drawImage(iconPath, labelX + 50, indicatorY + 1, ICON_W, ICON_H)
 			end
 		end
 	end
