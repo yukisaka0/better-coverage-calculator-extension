@@ -9,6 +9,7 @@
 - The result screen shows a table: rows are the effectiveness buckets (`0x`, `1/4x`, `1/2x`, `1x`, `2x`, `4x`); columns are `Base` (your current set) and one column per original type showing the count if that type were swapped for the one you picked.
 - Cells are colored green if the swap moved the count up vs Base, red if down.
 - With 3–4 original types, a pager at the bottom lets you flip between two pages of two columns each.
+- The replacement type you picked is shown at the bottom-left of the result screen (labeled `New type`) so you don't lose track of it across pages.
 
 ## Install
 
